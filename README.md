@@ -16,7 +16,9 @@ This repository only holds the downloads: the disk images are under [Releases](.
 2. The beta isn't notarised by Apple yet, so macOS stops it the first time. Click Done, then open System Settings › Privacy & Security and click Open Anyway. On macOS 14 you can instead Control-click Sight and choose Open.
 3. Sign in. Your browser opens your Sight account; after that Sight works offline too.
 
-To update, drag the new Sight to Applications and replace the old one. Your library, edits and looks stay as they were.
+From build 31, Sight updates itself: it looks once a day, or choose Sight › Check for Updates. From build 30 or earlier, drag the new Sight to Applications once and replace the old one. Your library, edits and looks stay as they were.
+
+Each release also holds `Sight-<version>-<build>.zip` and `feed.json`, which Sight's updater uses; to install by hand, use `Sight.dmg`.
 
 Each release lists the disk image's SHA-256, so you can check a download with `shasum -a 256 ~/Downloads/Sight.dmg`.
 
